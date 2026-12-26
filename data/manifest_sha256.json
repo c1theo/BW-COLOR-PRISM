@@ -1,0 +1,362 @@
+{
+  "C2000.5": {
+    "file": "C2000.5.col",
+    "bytes": 10892077,
+    "vertices": 2000,
+    "unique_edges": 999836,
+    "density": 0.5002,
+    "sha256": "b0c247f36ffbf02757d1f28e91589c5593e4389a185ce3c234053f4e6b17597f"
+  },
+  "DSJC1000.1": {
+    "file": "DSJC1000.1.col",
+    "bytes": 486114,
+    "vertices": 1000,
+    "unique_edges": 49629,
+    "density": 0.0994,
+    "sha256": "fe7fc0c54929b183a0bac97f760e6116acf1cc88a21f8b98378feaa56ce774ca"
+  },
+  "DSJC1000.5": {
+    "file": "DSJC1000.5.col",
+    "bytes": 2445393,
+    "vertices": 1000,
+    "unique_edges": 249826,
+    "density": 0.5002,
+    "sha256": "17b395030fbab1e2a6564396c3a161dbb3248423953e6b462377a018b8f4bb6c"
+  },
+  "DSJC1000.9": {
+    "file": "DSJC1000.9.col",
+    "bytes": 4398883,
+    "vertices": 1000,
+    "unique_edges": 449449,
+    "density": 0.8998,
+    "sha256": "b73613d4ec2eb988ff124258ebff728a2c08e603c778c7547a15f320a79f61c6"
+  },
+  "DSJC125.1": {
+    "file": "DSJC125.1.col",
+    "bytes": 6550,
+    "vertices": 125,
+    "unique_edges": 736,
+    "density": 0.095,
+    "sha256": "391a413b3eda8dc7efeedbcca75d4670c6d68e9846737941012abcb5f0782ba7"
+  },
+  "DSJC125.5": {
+    "file": "DSJC125.5.col",
+    "bytes": 32627,
+    "vertices": 125,
+    "unique_edges": 3891,
+    "density": 0.5021,
+    "sha256": "397532eba35e3ec48967b07da9e4e52f59570292a0adf23618d507ac99baaec6"
+  },
+  "DSJC125.9": {
+    "file": "DSJC125.9.col",
+    "bytes": 58058,
+    "vertices": 125,
+    "unique_edges": 6961,
+    "density": 0.8982,
+    "sha256": "e891c8d84e11ace37990614f235abefccc16c008a719034ee588ef740ca01628"
+  },
+  "DSJC250.1": {
+    "file": "DSJC250.1.col",
+    "bytes": 29852,
+    "vertices": 250,
+    "unique_edges": 3218,
+    "density": 0.1034,
+    "sha256": "9b0b7bc29f06ade94da16504079b4f8517827f5022cace2c580a0670f77eb735"
+  },
+  "DSJC250.5": {
+    "file": "DSJC250.5.col",
+    "bytes": 143585,
+    "vertices": 250,
+    "unique_edges": 15668,
+    "density": 0.5034,
+    "sha256": "a477dcea873f16a77cf1b28a9a25880fcee5889caf100278350c80bb43915e60"
+  },
+  "DSJC250.9": {
+    "file": "DSJC250.9.col",
+    "bytes": 255403,
+    "vertices": 250,
+    "unique_edges": 27897,
+    "density": 0.8963,
+    "sha256": "1b90f811e4d44f8937075865790b845e986b08b9da53caea57b2adf1c57383e7"
+  },
+  "DSJC500.1": {
+    "file": "DSJC500.1.col",
+    "bytes": 119611,
+    "vertices": 500,
+    "unique_edges": 12458,
+    "density": 0.0999,
+    "sha256": "0f8edf759fcd018d6a28352ba8ea4205900a90819ea1a2ae01404be1cfa949b1"
+  },
+  "DSJC500.5": {
+    "file": "DSJC500.5.col",
+    "bytes": 599512,
+    "vertices": 500,
+    "unique_edges": 62624,
+    "density": 0.502,
+    "sha256": "6ad680975652ea6c1d57652c90aba96cba25c4b921b670281c813edbd2ef7708"
+  },
+  "DSJC500.9": {
+    "file": "DSJC500.9.col",
+    "bytes": 1076265,
+    "vertices": 500,
+    "unique_edges": 112437,
+    "density": 0.9013,
+    "sha256": "95276841dffcde7c04de2fc1ae8e43b6c7b84173b4a9646b1cc6b392a3bd7b39"
+  },
+  "DSJR500.1c": {
+    "file": "DSJR500.1c.col",
+    "bytes": 1161196,
+    "vertices": 500,
+    "unique_edges": 121275,
+    "density": 0.9721,
+    "sha256": "ee2fb7859ee5801bbb12e8fb7f1c9fd126423c4fcdd1b459201dc23a36ead47b"
+  },
+  "DSJR500.5": {
+    "file": "DSJR500.5.col",
+    "bytes": 563810,
+    "vertices": 500,
+    "unique_edges": 58862,
+    "density": 0.4718,
+    "sha256": "6e8a78dd3df544b79c661e5298cfc0f2498541d49f12dce31138189a46793900"
+  },
+  "flat1000_50_0": {
+    "file": "flat1000_50_0.col",
+    "bytes": 2398023,
+    "vertices": 1000,
+    "unique_edges": 245000,
+    "density": 0.4905,
+    "sha256": "1158790efcc47a182129a5e5f81f63bcdf593ef5d70411c89ea077919a4c65e7"
+  },
+  "flat1000_60_0": {
+    "file": "flat1000_60_0.col",
+    "bytes": 2406409,
+    "vertices": 1000,
+    "unique_edges": 245830,
+    "density": 0.4922,
+    "sha256": "e9f3b91a5ae8d514ac12c995517c5c6e250561dbf46a293c7229a1cb7de0b88c"
+  },
+  "flat1000_76_0": {
+    "file": "flat1000_76_0.col",
+    "bytes": 2414939,
+    "vertices": 1000,
+    "unique_edges": 246708,
+    "density": 0.4939,
+    "sha256": "900ae0a368a435b9e32768de6c9eda71bbb2dc0dea609a4bd371c85a07aeba49"
+  },
+  "flat300_20_0": {
+    "file": "flat300_20_0.col",
+    "bytes": 198859,
+    "vertices": 300,
+    "unique_edges": 21375,
+    "density": 0.4766,
+    "sha256": "0047415aa6fafffa79ab45a67d65215e2c14888675f64bdf69d25d62d33290ac"
+  },
+  "flat300_26_0": {
+    "file": "flat300_26_0.col",
+    "bytes": 201295,
+    "vertices": 300,
+    "unique_edges": 21633,
+    "density": 0.4823,
+    "sha256": "96c5c739e6858fa9c40fe0b10becca03e5dc70bb05141be73487aa516600595d"
+  },
+  "flat300_28_0": {
+    "file": "flat300_28_0.col",
+    "bytes": 201829,
+    "vertices": 300,
+    "unique_edges": 21695,
+    "density": 0.4837,
+    "sha256": "cdceab73a5e8b51c9957d4fd8bc41fca3476a1d1da73b4ab090c547cc9f7d70b"
+  },
+  "fpsol2.i.1": {
+    "file": "fpsol2.i.1.col",
+    "bytes": 106164,
+    "vertices": 496,
+    "unique_edges": 11654,
+    "density": 0.0949,
+    "sha256": "39462d19547086d3795d18a4ce949ef96886900c9f3c6b3c5199eb0c5432b8a2"
+  },
+  "fpsol2.i.2": {
+    "file": "fpsol2.i.2.col",
+    "bytes": 76640,
+    "vertices": 451,
+    "unique_edges": 8691,
+    "density": 0.0856,
+    "sha256": "660ebcba830d86218134c45df81b8a6cb7af38b842daeaa4f802f47556c266d7"
+  },
+  "latin_square_10": {
+    "file": "latin_square_10.col",
+    "bytes": 2999870,
+    "vertices": 900,
+    "unique_edges": 307350,
+    "density": 0.7597,
+    "sha256": "7c05fafb0a2dcd8157ac7b81d53bfc68fe618f15eadb73be94c7b48040e047b3"
+  },
+  "le450_15c": {
+    "file": "le450_15c.col",
+    "bytes": 159925,
+    "vertices": 450,
+    "unique_edges": 16680,
+    "density": 0.1651,
+    "sha256": "13c18c5ce061a900eef434c0003fc03df0896fc035a6a35639c9c7b49f62d1fb"
+  },
+  "le450_15d": {
+    "file": "le450_15d.col",
+    "bytes": 160613,
+    "vertices": 450,
+    "unique_edges": 16750,
+    "density": 0.1658,
+    "sha256": "f4e06dba0c68e5d07584fcb52e92d89ac2eeee63a849c3dfa29d151690f5b24e"
+  },
+  "le450_25c": {
+    "file": "le450_25c.col",
+    "bytes": 166375,
+    "vertices": 450,
+    "unique_edges": 17343,
+    "density": 0.1717,
+    "sha256": "98bd407ab229a815b39ece98f1f1c268c5946c4f27013a75511dbfd2a3995524"
+  },
+  "le450_25d": {
+    "file": "le450_25d.col",
+    "bytes": 166639,
+    "vertices": 450,
+    "unique_edges": 17425,
+    "density": 0.1725,
+    "sha256": "8a8e80280296f45b12c24d2bed0f6111430c6fcb834c9922539bb95c6cd685f6"
+  },
+  "mulsol.i.1": {
+    "file": "mulsol.i.1.col",
+    "bytes": 33225,
+    "vertices": 197,
+    "unique_edges": 3925,
+    "density": 0.2033,
+    "sha256": "dd4d55ff7926e4e207c61bebf9cdb6011cd31eead8761aed9ef64343038ca8dd"
+  },
+  "mulsol.i.2": {
+    "file": "mulsol.i.2.col",
+    "bytes": 32612,
+    "vertices": 188,
+    "unique_edges": 3885,
+    "density": 0.221,
+    "sha256": "850086f76b33d19dd2adb638a4e14fd41848f90f0134bce8828e5fca0eba7126"
+  },
+  "myciel6": {
+    "file": "myciel6.col",
+    "bytes": 6008,
+    "vertices": 95,
+    "unique_edges": 755,
+    "density": 0.1691,
+    "sha256": "5bb1be3fcb0da7bada24b90fa4e1ef67a02cdbcb1aa1e69587b2a75e287f61b1"
+  },
+  "myciel7": {
+    "file": "myciel7.col",
+    "bytes": 20162,
+    "vertices": 191,
+    "unique_edges": 2360,
+    "density": 0.1301,
+    "sha256": "8037aaba268f3da68d8278c17694db04a18dacd9fbca669660f8edb1e6010602"
+  },
+  "queen11_11": {
+    "file": "queen11_11.col",
+    "bytes": 32677,
+    "vertices": 121,
+    "unique_edges": 1980,
+    "density": 0.2727,
+    "sha256": "f838597541d4fcd82cdb8b93e9bd5956ca7a17ee5e2ca827759153a4b68e7d50"
+  },
+  "queen12_12": {
+    "file": "queen12_12.col",
+    "bytes": 44289,
+    "vertices": 144,
+    "unique_edges": 2596,
+    "density": 0.2521,
+    "sha256": "22e0a9ef880216172b4a41efd14e26804ee7949acefe7bb6f9d2dff1786f6cf2"
+  },
+  "queen13_13": {
+    "file": "queen13_13.col",
+    "bytes": 58221,
+    "vertices": 169,
+    "unique_edges": 3328,
+    "density": 0.2344,
+    "sha256": "26b5f7f36d833c5d322c57ebcb39b6aa7c5c3cf21f1caa680bd614b815428241"
+  },
+  "queen14_14": {
+    "file": "queen14_14.col",
+    "bytes": 74749,
+    "vertices": 196,
+    "unique_edges": 4186,
+    "density": 0.219,
+    "sha256": "1025e0c230671a5fabf08bc64bf7375504692c1835f2e5a637395d8d5cf64a2d"
+  },
+  "queen15_15": {
+    "file": "queen15_15.col",
+    "bytes": 93958,
+    "vertices": 225,
+    "unique_edges": 5180,
+    "density": 0.2056,
+    "sha256": "9b0414f3bec03beec771c0bb0cc9ad975833662466f47156bb81ee1b28482503"
+  },
+  "queen16_16": {
+    "file": "queen16_16.col",
+    "bytes": 116170,
+    "vertices": 256,
+    "unique_edges": 6320,
+    "density": 0.1936,
+    "sha256": "40c2057c353c0e344949f952e0b03ac52938594fe73c272fb43f4df562be9fed"
+  },
+  "r1000.1c": {
+    "file": "r1000.1c.col",
+    "bytes": 4747991,
+    "vertices": 1000,
+    "unique_edges": 485090,
+    "density": 0.9712,
+    "sha256": "3a64c4a3ce89c8f21cafa4d6dffe8eda45e310b06ff80b1678a62bd0e4ca6f71"
+  },
+  "r1000.5": {
+    "file": "r1000.5.col",
+    "bytes": 2332263,
+    "vertices": 1000,
+    "unique_edges": 238267,
+    "density": 0.477,
+    "sha256": "ad6813b49618c277c69f55c7eb2a9d1d5c2df476626dd1e27549562570099d69"
+  },
+  "r250.5": {
+    "file": "r250.5.col",
+    "bytes": 136112,
+    "vertices": 250,
+    "unique_edges": 14849,
+    "density": 0.4771,
+    "sha256": "85401541f04ef388c9595f6d6177c902cea2dae3e4ca6e18176d72e93d6db878"
+  },
+  "school1": {
+    "file": "school1.col",
+    "bytes": 180931,
+    "vertices": 385,
+    "unique_edges": 19095,
+    "density": 0.2583,
+    "sha256": "6e1ed2fe10d04c46cff6dd62506f2deffedce47e310400d37d3d5f7bfc20db2f"
+  },
+  "school1_nsh": {
+    "file": "school1_nsh.col",
+    "bytes": 137498,
+    "vertices": 352,
+    "unique_edges": 14612,
+    "density": 0.2365,
+    "sha256": "1176f8ff58d903d0486125f6020c195d7c6f99494fadc57076364b6b9274f1b1"
+  },
+  "zeroin.i.1": {
+    "file": "zeroin.i.1.col",
+    "bytes": 34727,
+    "vertices": 211,
+    "unique_edges": 4100,
+    "density": 0.1851,
+    "sha256": "42f82df1b7d4933483a04653f11c603a30b952f9e742dca6f838a8e07b10b3aa"
+  },
+  "zeroin.i.2": {
+    "file": "zeroin.i.2.col",
+    "bytes": 29840,
+    "vertices": 211,
+    "unique_edges": 3541,
+    "density": 0.1598,
+    "sha256": "eb9ae2a30b6d49c1f0dd1508efaa002fabc110eec661e1aa9bd40491b8be19d5"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "benchmark": "Official DIMACS Graph Coloring Benchmark Suite (45 Graphs)",
+  "graphs_count": 45,
+  "total_runs_executed": 270,
+  "total_verified_runs": 270,
+  "zero_monochromatic_edge_pct": 100.0,
+  "certs_verified_on_disk": 45,
+  "ablation_arms": {
+    "dsatur": {
+      "graphs": 45,
+      "verified": 45,
+      "sum_k": 2804,
+      "sum_bks": 2251,
+      "sum_gap_to_bks": 553,
+      "mean_gap_to_bks": 12.2889,
+      "mean_pct_gap": 26.753,
+      "bks_matched": 8,
+      "opt_matched": 8,
+      "strict_bks_beats": 0,
+      "total_gpx_gens": 0,
+      "total_kempe_swaps": 0,
+      "total_tabu_iters": 0
+    },
+    "rlf": {
+      "graphs": 45,
+      "verified": 45,
+      "sum_k": 2693,
+      "sum_bks": 2251,
+      "sum_gap_to_bks": 442,
+      "mean_gap_to_bks": 9.8222,
+      "mean_pct_gap": 20.964,
+      "bks_matched": 8,
+      "opt_matched": 8,
+      "strict_bks_beats": 0,
+      "total_gpx_gens": 0,
+      "total_kempe_swaps": 0,
+      "total_tabu_iters": 0
+    },
+    "tabucol": {
+      "graphs": 45,
+      "verified": 45,
+      "sum_k": 2482,
+      "sum_bks": 2251,
+      "sum_gap_to_bks": 231,
+      "mean_gap_to_bks": 5.1333,
+      "mean_pct_gap": 9.296,
+      "bks_matched": 16,
+      "opt_matched": 14,
+      "strict_bks_beats": 0,
+      "total_gpx_gens": 0,
+      "total_kempe_swaps": 0,
+      "total_tabu_iters": 78058666
+    },
+    "bw_color_prism": {
+      "graphs": 45,
+      "verified": 45,
+      "sum_k": 2462,
+      "sum_bks": 2251,
+      "sum_gap_to_bks": 211,
+      "mean_gap_to_bks": 4.6889,
+      "mean_pct_gap": 7.372,
+      "bks_matched": 19,
+      "opt_matched": 17,
+      "strict_bks_beats": 0,
+      "total_gpx_gens": 3794,
+      "total_kempe_swaps": 15271,
+      "total_tabu_iters": 83989116
+    }
+  },
+  "ablation_paired": {
+    "bw_vs_dsatur": {
+      "n": 45,
+      "wins": 36,
+      "ties": 9,
+      "losses": 0,
+      "total_colors_saved": 342,
+      "mean_colors_saved": 7.6,
+      "wilcoxon_p": 1.5977165877141436e-07
+    },
+    "bw_vs_rlf": {
+      "n": 45,
+      "wins": 36,
+      "ties": 9,
+      "losses": 0,
+      "total_colors_saved": 231,
+      "mean_colors_saved": 5.1333,
+      "wilcoxon_p": 1.538269005674008e-07
+    },
+    "bw_vs_tabucol": {
+      "n": 45,
+      "wins": 14,
+      "ties": 28,
+      "losses": 3,
+      "total_colors_saved": 20,
+      "mean_colors_saved": 0.4444,
+      "wilcoxon_p": 0.016561074009088364
+    }
+  },
+  "deep_arms": {
+    "tabucol": {
+      "graphs": 45,
+      "verified": 45,
+      "sum_k": 2454,
+      "sum_bks": 2251,
+      "sum_gap_to_bks": 203,
+      "mean_gap_to_bks": 4.5111,
+      "mean_pct_gap": 7.895,
+      "bks_matched": 16,
+      "opt_matched": 14,
+      "strict_bks_beats": 0,
+      "total_gpx_gens": 0,
+      "total_kempe_swaps": 0,
+      "total_tabu_iters": 1197209759
+    },
+    "bw_color_prism": {
+      "graphs": 45,
+      "verified": 45,
+      "sum_k": 2435,
+      "sum_bks": 2251,
+      "sum_gap_to_bks": 184,
+      "mean_gap_to_bks": 4.0889,
+      "mean_pct_gap": 6.669,
+      "bks_matched": 20,
+      "opt_matched": 18,
+      "strict_bks_beats": 0,
+      "total_gpx_gens": 54060,
+      "total_kempe_swaps": 230758,
+      "total_tabu_iters": 1260003076
+    }
+  },
+  "deep_paired": {
+    "bw_vs_tabucol": {
+      "n": 45,
+      "wins": 13,
+      "ties": 30,
+      "losses": 2,
+      "total_colors_saved": 19,
+      "mean_colors_saved": 0.4222,
+      "wilcoxon_p": 0.004538589253429738
+    }
+  },
+  "deep_by_family": {
+    "DSJC / C2000": {
+      "count": 15,
+      "tabucol_sum_gap": 75,
+      "bw_sum_gap": 69,
+      "tabucol_mean_gap": 5.0,
+      "bw_mean_gap": 4.6,
+      "bw_bks_matched": 5
+    },
+    "Flat (Planted)": {
+      "count": 6,
+      "tabucol_sum_gap": 97,
+      "bw_sum_gap": 86,
+      "tabucol_mean_gap": 16.167,
+      "bw_mean_gap": 14.333,
+      "bw_bks_matched": 2
+    },
+    "Geometric (r*)": {
+      "count": 3,
+      "tabucol_sum_gap": 11,
+      "bw_sum_gap": 10,
+      "tabucol_mean_gap": 3.667,
+      "bw_mean_gap": 3.333,
+      "bw_bks_matched": 1
+    },
+    "Latin Square": {
+      "count": 1,
+      "tabucol_sum_gap": 10,
+      "bw_sum_gap": 11,
+      "tabucol_mean_gap": 10.0,
+      "bw_mean_gap": 11.0,
+      "bw_bks_matched": 0
+    },
+    "Leighton (le450)": {
+      "count": 4,
+      "tabucol_sum_gap": 4,
+      "bw_sum_gap": 2,
+      "tabucol_mean_gap": 1.0,
+      "bw_mean_gap": 0.5,
+      "bw_bks_matched": 2
+    },
+    "Queen": {
+      "count": 6,
+      "tabucol_sum_gap": 6,
+      "bw_sum_gap": 6,
+      "tabucol_mean_gap": 1.0,
+      "bw_mean_gap": 1.0,
+      "bw_bks_matched": 0
+    },
+    "Structured / Register": {
+      "count": 10,
+      "tabucol_sum_gap": 0,
+      "bw_sum_gap": 0,
+      "tabucol_mean_gap": 0.0,
+      "bw_mean_gap": 0.0,
+      "bw_bks_matched": 10
+    }
+  }
+}
